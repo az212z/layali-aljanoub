@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ليالي الجنوب">
+  <rect width="64" height="64" rx="14" fill="#5A3A1E"/>
+  <!-- قط عسيري geometric motif -->
+  <g fill="none" stroke="#E0A526" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 11 L48 21 V43 L32 53 L16 43 V21 Z"/>
+    <path d="M32 20 L40 25 V35 L32 40 L24 35 V25 Z" stroke="#C75B39"/>
+    <path d="M32 26 L32 38 M27 28.5 L37 35.5 M37 28.5 L27 35.5" stroke="#4E7C59"/>
+  </g>
+</svg>
